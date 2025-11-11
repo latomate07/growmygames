@@ -1,0 +1,16 @@
+/harvester-daemon/target
+Cargo.lock
+
+/harvester-ui/node_modules
+/harvester-ui/dist
+/harvester-ui/release
+pnpm-lock.yaml
+.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+.DS_Store
+*.log
+.vscode/
+.idea/
